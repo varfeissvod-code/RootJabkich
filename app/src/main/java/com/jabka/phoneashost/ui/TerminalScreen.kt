@@ -48,11 +48,11 @@ fun TerminalScreen(controller: HostController, mode: LinkMode, modifier: Modifie
                     input = ""
                     controller.runTask("» $cmd") {
                         val output = when (mode) {
-                            LinkMode.ADB -> adb?.shell(cmd) ?: "нет ADB-соединения"
-                            LinkMode.FASTBOOT -> fastboot?.command(cmd) { info -> log("  $info") } ?: "нет fastboot-соединения"
+                            LinkMode.ADB -> controller.adb?.shell(cmd) ?: "нет ADB-соединения"
+                            LinkMode.FASTBOOT -> controller.fastboot?.command(cmd) { info -> controller.log("  $info") } ?: "нет fastboot-соединения"
                             else -> "нет соединения"
                         }
-                        if (output.isNotBlank()) log(output.trimEnd())
+                        if (output.isNotBlank()) controller.log(output.trimEnd())
                     }
                 },
             ) { Text("▶") }
