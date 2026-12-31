@@ -24,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.res.stringResource
 import com.jabka.phoneashost.ui.ConnState
 import com.jabka.phoneashost.ui.HostController
 import com.jabka.phoneashost.ui.LogConsole
@@ -33,8 +34,6 @@ import com.jabka.phoneashost.ui.ScenariosScreen
 import com.jabka.phoneashost.ui.SettingsScreen
 import com.jabka.phoneashost.ui.TerminalScreen
 import com.jabka.phoneashost.ui.theme.PhoneAsHostTheme
-import androidx.compose.ui.res.stringResource
-import com.jabka.phoneashost.usb.LinkMode
 
 class MainActivity : ComponentActivity() {
 
@@ -80,6 +79,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @androidx.compose.runtime.Composable
 private fun AppScreen(controller: HostController) {
     val state by controller.state.collectAsState()
@@ -94,7 +94,7 @@ private fun AppScreen(controller: HostController) {
                         Text(
                             text = statusText(state.conn, state.deviceLabel),
                             style = MaterialTheme.typography.labelSmall,
-                        ) // текст уже локализован ниже через stringResource по каждому состоянию
+                        )
                     }
                 },
             )
