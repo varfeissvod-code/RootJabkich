@@ -21,14 +21,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Accept Android SDK licenses
+        run: yes | sdkmanager --licenses || true
 
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
-
-      # В репозитории нет бинарного gradle-wrapper.jar (он генерируется здесь,
-      # на раннере с доступом в сеть) — после этого шага появляется ./gradlew.
       - name: Generate Gradle wrapper
         run: gradle wrapper --gradle-version 8.7
 
