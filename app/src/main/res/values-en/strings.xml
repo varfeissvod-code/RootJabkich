@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PhoneAsHost</string>
+
+    <string name="tab_scenarios">Scenarios</string>
+    <string name="tab_root">Root</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="status_disconnected">Not connected — plug a cable into the OTG port</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_waiting_approval">Waiting for confirmation on the second device\'s screen…</string>
+    <string name="status_error">Connection error, see the log</string>
+
+    <string name="warning_confirm_button">Proceed</string>
+    <string name="warning_cancel_button">Cancel</string>
+    <string name="warning_risks_label">Risks:</string>
+    <string name="warning_understood_checkbox">I understand the risks and want to proceed</string>
+
+    <string name="settings_language_title">Interface language</string>
+    <string name="settings_language_hint">Pick a language — applies instantly across the whole UI</string>
+</resources>

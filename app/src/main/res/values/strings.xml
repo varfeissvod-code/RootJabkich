@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PhoneAsHost</string>
+
+    <string name="tab_scenarios">Сценарии</string>
+    <string name="tab_root">Рут</string>
+    <string name="tab_terminal">Терминал</string>
+    <string name="tab_settings">Настройки</string>
+
+    <string name="status_disconnected">Не подключено — вставьте кабель в OTG-порт</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_waiting_approval">Ждём подтверждения на экране второго устройства…</string>
+    <string name="status_error">Ошибка подключения, см. лог</string>
+
+    <string name="warning_confirm_button">Выполнить</string>
+    <string name="warning_cancel_button">Отмена</string>
+    <string name="warning_risks_label">Риски:</string>
+    <string name="warning_understood_checkbox">Я понимаю риски и хочу продолжить</string>
+
+    <string name="settings_language_title">Язык интерфейса</string>
+    <string name="settings_language_hint">Выберите язык — применится сразу ко всему интерфейсу</string>
+</resources>

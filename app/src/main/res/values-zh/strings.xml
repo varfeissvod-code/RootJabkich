@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PhoneAsHost</string>
+
+    <string name="tab_scenarios">场景</string>
+    <string name="tab_root">Root</string>
+    <string name="tab_terminal">终端</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="status_disconnected">未连接 — 请将数据线插入 OTG 接口</string>
+    <string name="status_connecting">正在连接…</string>
+    <string name="status_waiting_approval">等待在第二台设备屏幕上确认…</string>
+    <string name="status_error">连接出错，请查看日志</string>
+
+    <string name="warning_confirm_button">执行</string>
+    <string name="warning_cancel_button">取消</string>
+    <string name="warning_risks_label">风险：</string>
+    <string name="warning_understood_checkbox">我了解风险，确认继续</string>
+
+    <string name="settings_language_title">界面语言</string>
+    <string name="settings_language_hint">选择语言 — 将立即应用到整个界面</string>
+</resources>

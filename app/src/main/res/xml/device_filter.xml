@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Интерфейс ADB: class=0xFF (vendor-specific) subclass=0x42 protocol=0x01
+      Интерфейс fastboot: class=0xFF subclass=0x42 protocol=0x03
+      vendor-id/product-id не указываем — подходит любое устройство в adb/fastboot режиме.
+    -->
+    <usb-device class="255" subclass="66" protocol="1" />
+    <usb-device class="255" subclass="66" protocol="3" />
+</resources>

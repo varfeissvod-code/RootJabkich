@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Голова -->
+    <path android:fillColor="#FFF6FA" android:pathData="M48,14 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0" />
+    <!-- Волосы (чёлка) -->
+    <path android:fillColor="#FF7FB0" android:pathData="M18,10 Q48,-10 78,10 L78,22 Q48,2 18,22 Z" />
+    <!-- Глаза -->
+    <path android:fillColor="#221426" android:pathData="M34,16 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#221426" android:pathData="M62,16 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Румянец -->
+    <path android:fillColor="#FFB3CE" android:pathData="M26,24 m-4,0 a4,2 0 1,0 8,0 a4,2 0 1,0 -8,0" />
+    <path android:fillColor="#FFB3CE" android:pathData="M70,24 m-4,0 a4,2 0 1,0 8,0 a4,2 0 1,0 -8,0" />
+    <!-- Улыбка -->
+    <path
+        android:strokeColor="#221426"
+        android:strokeWidth="2"
+        android:pathData="M40,28 Q48,34 56,28" />
+</vector>
